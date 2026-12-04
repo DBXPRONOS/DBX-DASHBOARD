@@ -1,138 +1,376 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "06:11",
+  "date": "2026-12-04",
+  "updated_at": "14:18",
   "stats": {
-    "total_picks": 10,
-    "safes_vip": 0,
+    "total_picks": 21,
+    "safes_vip": 1,
     "value_bets": 0,
-    "score_moyen": 5.3,
+    "score_moyen": 5.4,
     "real_stats_picks": 0,
-    "odds_only_picks": 10
+    "odds_only_picks": 21
   },
   "picks": [
     {
-      "home_team": "Juventus",
-      "away_team": "Sassuolo",
-      "league": "Coppa Italia",
-      "time": "20h00",
-      "type": "grid",
-      "score": 7.4,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.7446,
-      "prob_x": 0.1629,
-      "prob_2": 0.0925,
-      "prob_over": 0.5901,
-      "odd_1": 1.27,
-      "odd_x": 6.0,
-      "odd_2": 9.5,
+      "home_team": "Bayern Munich",
+      "away_team": "SC Paderborn",
+      "league": "GER-Bundesliga",
+      "time": "19h30",
+      "type": "safe",
+      "score": 8.0,
+      "selection": "Bayern Munich gagne",
+      "market": "1X2 - 1",
+      "odd": 1.15,
+      "model_prob": 0.7954,
+      "stake_pct": 0.03,
+      "tags": [
+        "Safe VIP : 80%"
+      ],
+      "prob_1": 0.7954,
+      "prob_x": 0.1372,
+      "prob_2": 0.0674,
+      "prob_over": 0.62,
+      "odd_1": 1.15,
+      "odd_x": 8.83,
+      "odd_2": 16.27,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 2.36,
-      "lam_away": 0.7,
-      "prob_over_05": 0.9531,
-      "prob_over_15": 0.8096,
-      "prob_over_25": 0.5901,
-      "prob_over_35": 0.3662,
-      "prob_btts": 0.4559,
-      "prob_home_scores": 0.9056,
-      "prob_away_scores": 0.5034,
+      "lam_home": 2.58,
+      "lam_away": 0.62,
+      "prob_over_05": 0.9592,
+      "prob_over_15": 0.8287,
+      "prob_over_25": 0.62,
+      "prob_over_35": 0.3974,
+      "prob_btts": 0.427,
+      "prob_home_scores": 0.9242,
+      "prob_away_scores": 0.4621,
       "prob_score_matrix": [
         {
           "score": "2-0",
-          "prob": 0.1306
-        },
-        {
-          "score": "1-0",
-          "prob": 0.1107
+          "prob": 0.1357
         },
         {
           "score": "3-0",
-          "prob": 0.1027
+          "prob": 0.1167
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1052
         },
         {
           "score": "2-1",
-          "prob": 0.0914
+          "prob": 0.0841
         },
         {
-          "score": "1-1",
-          "prob": 0.0775
+          "score": "4-0",
+          "prob": 0.0753
         }
       ],
       "live_watch": true,
-      "favori_team": "Juventus"
+      "favori_team": "Bayern Munich"
     },
     {
-      "home_team": "Tottenham Hotspur",
-      "away_team": "Fulham",
-      "league": "ENG-Premier League",
-      "time": "20h00",
+      "home_team": "Sporting Lisbon",
+      "away_team": "CS Maritimo",
+      "league": "POR-Primeira Liga",
+      "time": "20h15",
       "type": "grid",
-      "score": 5.9,
+      "score": 7.8,
       "selection": null,
       "market": null,
       "odd": null,
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.59,
-      "prob_x": 0.2245,
-      "prob_2": 0.1856,
-      "prob_over": 0.5258,
-      "odd_1": 1.7,
-      "odd_x": 3.7,
-      "odd_2": 4.3,
+      "prob_1": 0.7848,
+      "prob_x": 0.1432,
+      "prob_2": 0.072,
+      "prob_over": 0.6095,
+      "odd_1": 1.12,
+      "odd_x": 7.0,
+      "odd_2": 14.0,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 1.85,
-      "lam_away": 0.93,
-      "prob_over_05": 0.938,
-      "prob_over_15": 0.7655,
-      "prob_over_25": 0.5258,
-      "prob_over_35": 0.3036,
-      "prob_btts": 0.5102,
-      "prob_home_scores": 0.8428,
-      "prob_away_scores": 0.6054,
+      "lam_home": 2.52,
+      "lam_away": 0.63,
+      "prob_over_05": 0.9571,
+      "prob_over_15": 0.8221,
+      "prob_over_25": 0.6095,
+      "prob_over_35": 0.3863,
+      "prob_btts": 0.4298,
+      "prob_home_scores": 0.9195,
+      "prob_away_scores": 0.4674,
       "prob_score_matrix": [
         {
-          "score": "1-0",
-          "prob": 0.1148
-        },
-        {
-          "score": "1-1",
-          "prob": 0.1067
-        },
-        {
           "score": "2-0",
-          "prob": 0.1062
-        },
-        {
-          "score": "2-1",
-          "prob": 0.0987
+          "prob": 0.1361
         },
         {
           "score": "3-0",
-          "prob": 0.0655
+          "prob": 0.1143
+        },
+        {
+          "score": "1-0",
+          "prob": 0.108
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0857
+        },
+        {
+          "score": "3-1",
+          "prob": 0.072
+        }
+      ],
+      "live_watch": true,
+      "favori_team": "Sporting Lisbon"
+    },
+    {
+      "home_team": "Galatasaray",
+      "away_team": "Çaykur Rizespor",
+      "league": "TUR-Super Lig",
+      "time": "17h00",
+      "type": "grid",
+      "score": 6.9,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.6883,
+      "prob_x": 0.1878,
+      "prob_2": 0.1239,
+      "prob_over": 0.5655,
+      "odd_1": 1.39,
+      "odd_x": 4.86,
+      "odd_2": 6.41,
+      "odd_over_25": 1.38,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 2.16,
+      "lam_away": 0.79,
+      "prob_over_05": 0.9476,
+      "prob_over_15": 0.7932,
+      "prob_over_25": 0.5655,
+      "prob_over_35": 0.3416,
+      "prob_btts": 0.4832,
+      "prob_home_scores": 0.8847,
+      "prob_away_scores": 0.5462,
+      "prob_score_matrix": [
+        {
+          "score": "2-0",
+          "prob": 0.1221
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1131
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0965
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0893
+        },
+        {
+          "score": "3-0",
+          "prob": 0.0879
+        }
+      ],
+      "live_watch": true,
+      "favori_team": "Galatasaray"
+    },
+    {
+      "home_team": "Arminia Bielefeld",
+      "away_team": "Dynamo Dresden",
+      "league": "GER-2.Bundesliga",
+      "time": "17h30",
+      "type": "grid",
+      "score": 5.6,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.564,
+      "prob_x": 0.2313,
+      "prob_2": 0.2047,
+      "prob_over": 0.5234,
+      "odd_1": 1.8,
+      "odd_x": 3.85,
+      "odd_2": 3.85,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.79,
+      "lam_away": 0.98,
+      "prob_over_05": 0.9373,
+      "prob_over_15": 0.7638,
+      "prob_over_25": 0.5234,
+      "prob_over_35": 0.3014,
+      "prob_btts": 0.5204,
+      "prob_home_scores": 0.833,
+      "prob_away_scores": 0.6247,
+      "prob_score_matrix": [
+        {
+          "score": "1-0",
+          "prob": 0.1122
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1099
+        },
+        {
+          "score": "2-0",
+          "prob": 0.1004
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0984
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0627
         }
       ],
       "live_watch": false,
-      "favori_team": "Tottenham Hotspur"
+      "favori_team": "Arminia Bielefeld"
     },
     {
-      "home_team": "Atlético Paso",
-      "away_team": "Sevilla",
-      "league": "Copa del Rey",
-      "time": "18h00",
+      "home_team": "Dijon",
+      "away_team": "Sochaux",
+      "league": "FRA-Ligue 2",
+      "time": "19h00",
+      "type": "grid",
+      "score": 5.5,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.5523,
+      "prob_x": 0.2353,
+      "prob_2": 0.2124,
+      "prob_over": 0.5161,
+      "odd_1": 1.85,
+      "odd_x": 3.6,
+      "odd_2": 3.75,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.75,
+      "lam_away": 0.99,
+      "prob_over_05": 0.9354,
+      "prob_over_15": 0.7585,
+      "prob_over_25": 0.5161,
+      "prob_over_35": 0.2947,
+      "prob_btts": 0.5192,
+      "prob_home_scores": 0.8262,
+      "prob_away_scores": 0.6284,
+      "prob_score_matrix": [
+        {
+          "score": "1-0",
+          "prob": 0.113
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1119
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0989
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0979
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0646
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Dijon"
+    },
+    {
+      "home_team": "Alavés",
+      "away_team": "Espanyol",
+      "league": "ESP-La Liga",
+      "time": "20h00",
+      "type": "grid",
+      "score": 5.5,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.5501,
+      "prob_x": 0.2381,
+      "prob_2": 0.2118,
+      "prob_over": 0.5039,
+      "odd_1": 1.88,
+      "odd_x": 3.3,
+      "odd_2": 3.95,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.72,
+      "lam_away": 0.97,
+      "prob_over_05": 0.9321,
+      "prob_over_15": 0.7495,
+      "prob_over_25": 0.5039,
+      "prob_over_35": 0.2837,
+      "prob_btts": 0.5097,
+      "prob_home_scores": 0.8209,
+      "prob_away_scores": 0.6209,
+      "prob_score_matrix": [
+        {
+          "score": "1-0",
+          "prob": 0.1168
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1133
+        },
+        {
+          "score": "2-0",
+          "prob": 0.1004
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0974
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0679
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Alavés"
+    },
+    {
+      "home_team": "Pisa",
+      "away_team": "Sampdoria",
+      "league": "ITA-Serie B",
+      "time": "19h30",
       "type": "grid",
       "score": 5.3,
       "selection": null,
@@ -141,116 +379,234 @@
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.1398,
-      "prob_x": 0.2053,
-      "prob_2": 0.6549,
-      "prob_over": 0.5258,
-      "odd_1": 7.96,
-      "odd_x": 6.47,
-      "odd_2": 1.23,
+      "prob_1": 0.5283,
+      "prob_x": 0.2431,
+      "prob_2": 0.2286,
+      "prob_over": 0.5015,
+      "odd_1": 1.95,
+      "odd_x": 3.3,
+      "odd_2": 3.6,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 0.79,
-      "lam_away": 1.99,
-      "prob_over_05": 0.938,
-      "prob_over_15": 0.7655,
-      "prob_over_25": 0.5258,
-      "prob_over_35": 0.3036,
-      "prob_btts": 0.4715,
-      "prob_home_scores": 0.5462,
-      "prob_away_scores": 0.8633,
-      "prob_score_matrix": [
-        {
-          "score": "0-1",
-          "prob": 0.1235
-        },
-        {
-          "score": "0-2",
-          "prob": 0.1228
-        },
-        {
-          "score": "1-1",
-          "prob": 0.0975
-        },
-        {
-          "score": "1-2",
-          "prob": 0.097
-        },
-        {
-          "score": "0-3",
-          "prob": 0.0815
-        }
-      ],
-      "live_watch": true,
-      "favori_team": "Sevilla"
-    },
-    {
-      "home_team": "Varbergs BoIS",
-      "away_team": "Örgryte IS",
-      "league": "SWE-Allsvenskan",
-      "time": "18h00",
-      "type": "grid",
-      "score": 4.9,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.4186,
-      "prob_x": 0.2604,
-      "prob_2": 0.3209,
-      "prob_over": 0.4891,
-      "odd_1": 2.61,
-      "odd_x": 3.47,
-      "odd_2": 2.71,
-      "odd_over_25": null,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.42,
-      "lam_away": 1.21,
-      "prob_over_05": 0.9279,
-      "prob_over_15": 0.7384,
-      "prob_over_25": 0.4891,
-      "prob_over_35": 0.2705,
-      "prob_btts": 0.5322,
-      "prob_home_scores": 0.7583,
-      "prob_away_scores": 0.7018,
+      "lam_home": 1.67,
+      "lam_away": 1.01,
+      "prob_over_05": 0.9314,
+      "prob_over_15": 0.7477,
+      "prob_over_25": 0.5015,
+      "prob_over_35": 0.2815,
+      "prob_btts": 0.5161,
+      "prob_home_scores": 0.8118,
+      "prob_away_scores": 0.6358,
       "prob_score_matrix": [
         {
           "score": "1-1",
-          "prob": 0.1238
+          "prob": 0.1156
         },
         {
           "score": "1-0",
-          "prob": 0.1024
+          "prob": 0.1145
         },
         {
           "score": "2-1",
-          "prob": 0.0879
+          "prob": 0.0966
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0956
         },
         {
           "score": "0-1",
-          "prob": 0.0872
-        },
-        {
-          "score": "1-2",
-          "prob": 0.0749
+          "prob": 0.0692
         }
       ],
       "live_watch": false,
-      "favori_team": "Varbergs BoIS"
+      "favori_team": "Pisa"
     },
     {
-      "home_team": "SD Amorebieta",
-      "away_team": "CA Osasuna",
-      "league": "Copa del Rey",
-      "time": "20h00",
+      "home_team": "Molde",
+      "away_team": "Viking FK",
+      "league": "NOR-Eliteserien",
+      "time": "18h00",
+      "type": "grid",
+      "score": 5.1,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.2723,
+      "prob_x": 0.2501,
+      "prob_2": 0.4776,
+      "prob_over": 0.5088,
+      "odd_1": 3.7,
+      "odd_x": 4.5,
+      "odd_2": 1.72,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.13,
+      "lam_away": 1.58,
+      "prob_over_05": 0.9335,
+      "prob_over_15": 0.7531,
+      "prob_over_25": 0.5088,
+      "prob_over_35": 0.2881,
+      "prob_btts": 0.5375,
+      "prob_home_scores": 0.677,
+      "prob_away_scores": 0.794,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1188
+        },
+        {
+          "score": "0-1",
+          "prob": 0.1051
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0938
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0831
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0752
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Viking FK"
+    },
+    {
+      "home_team": "Toulouse",
+      "away_team": "Paris Saint Germain",
+      "league": "FRA-Ligue 1",
+      "time": "19h45",
+      "type": "grid",
+      "score": 5.0,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.1621,
+      "prob_x": 0.2208,
+      "prob_2": 0.6171,
+      "prob_over": 0.5039,
+      "odd_1": 7.28,
+      "odd_x": 5.19,
+      "odd_2": 1.42,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 0.83,
+      "lam_away": 1.86,
+      "prob_over_05": 0.9321,
+      "prob_over_15": 0.7495,
+      "prob_over_25": 0.5039,
+      "prob_over_35": 0.2837,
+      "prob_btts": 0.4762,
+      "prob_home_scores": 0.564,
+      "prob_away_scores": 0.8443,
+      "prob_score_matrix": [
+        {
+          "score": "0-1",
+          "prob": 0.1263
+        },
+        {
+          "score": "0-2",
+          "prob": 0.1174
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1048
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0975
+        },
+        {
+          "score": "0-3",
+          "prob": 0.0728
+        }
+      ],
+      "live_watch": true,
+      "favori_team": "Paris Saint Germain"
+    },
+    {
+      "home_team": "FC Energie Cottbus",
+      "away_team": "VfL Osnabrück",
+      "league": "GER-2.Bundesliga",
+      "time": "17h30",
+      "type": "grid",
+      "score": 5.0,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.4411,
+      "prob_x": 0.2559,
+      "prob_2": 0.303,
+      "prob_over": 0.5015,
+      "odd_1": 2.2,
+      "odd_x": 3.35,
+      "odd_2": 2.5,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.49,
+      "lam_away": 1.19,
+      "prob_over_05": 0.9314,
+      "prob_over_15": 0.7477,
+      "prob_over_25": 0.5015,
+      "prob_over_35": 0.2815,
+      "prob_btts": 0.539,
+      "prob_home_scores": 0.7746,
+      "prob_away_scores": 0.6958,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1216
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1022
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0906
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0816
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0761
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "FC Energie Cottbus"
+    },
+    {
+      "home_team": "Annecy FC",
+      "away_team": "Stade Lavallois",
+      "league": "FRA-Ligue 2",
+      "time": "19h00",
       "type": "grid",
       "score": 4.9,
       "selection": null,
@@ -259,57 +615,57 @@
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.1841,
-      "prob_x": 0.2317,
-      "prob_2": 0.5842,
+      "prob_1": 0.4722,
+      "prob_x": 0.254,
+      "prob_2": 0.2739,
       "prob_over": 0.494,
-      "odd_1": 6.01,
-      "odd_x": 4.37,
-      "odd_2": 1.45,
-      "odd_over_25": null,
+      "odd_1": 2.31,
+      "odd_x": 3.49,
+      "odd_2": 3.16,
+      "odd_over_25": 1.88,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 0.88,
-      "lam_away": 1.77,
+      "lam_home": 1.54,
+      "lam_away": 1.11,
       "prob_over_05": 0.9293,
       "prob_over_15": 0.7421,
       "prob_over_25": 0.494,
       "prob_over_35": 0.2749,
-      "prob_btts": 0.4855,
-      "prob_home_scores": 0.5852,
-      "prob_away_scores": 0.8297,
+      "prob_btts": 0.5267,
+      "prob_home_scores": 0.7856,
+      "prob_away_scores": 0.6704,
       "prob_score_matrix": [
         {
-          "score": "0-1",
-          "prob": 0.1251
-        },
-        {
-          "score": "0-2",
-          "prob": 0.1107
-        },
-        {
           "score": "1-1",
-          "prob": 0.11
+          "prob": 0.1208
         },
         {
-          "score": "1-2",
-          "prob": 0.0974
+          "score": "1-0",
+          "prob": 0.1088
         },
         {
-          "score": "0-0",
-          "prob": 0.0707
+          "score": "2-1",
+          "prob": 0.093
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0838
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0784
         }
       ],
       "live_watch": false,
-      "favori_team": "CA Osasuna"
+      "favori_team": "Annecy FC"
     },
     {
-      "home_team": "CD Coria",
-      "away_team": "Málaga",
-      "league": "Copa del Rey",
-      "time": "20h00",
+      "home_team": "SC Telstar",
+      "away_team": "Groningen",
+      "league": "NED-Eredivisie",
+      "time": "19h00",
       "type": "grid",
       "score": 4.9,
       "selection": null,
@@ -318,116 +674,175 @@
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.3084,
-      "prob_x": 0.2582,
-      "prob_2": 0.4334,
-      "prob_over": 0.494,
-      "odd_1": 3.34,
-      "odd_x": 3.74,
-      "odd_2": 1.93,
-      "odd_over_25": 1.82,
+      "prob_1": 0.3435,
+      "prob_x": 0.2617,
+      "prob_2": 0.3948,
+      "prob_over": 0.4891,
+      "odd_1": 3.0,
+      "odd_x": 3.5,
+      "odd_2": 2.1,
+      "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 1.19,
-      "lam_away": 1.46,
+      "lam_home": 1.26,
+      "lam_away": 1.37,
+      "prob_over_05": 0.9279,
+      "prob_over_15": 0.7384,
+      "prob_over_25": 0.4891,
+      "prob_over_35": 0.2705,
+      "prob_btts": 0.5343,
+      "prob_home_scores": 0.7163,
+      "prob_away_scores": 0.7459,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1244
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0987
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0908
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0852
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0784
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Groningen"
+    },
+    {
+      "home_team": "Rheindorf Altach",
+      "away_team": "RB Salzburg",
+      "league": "AUT-Bundesliga",
+      "time": "18h30",
+      "type": "grid",
+      "score": 4.9,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.241,
+      "prob_x": 0.2479,
+      "prob_2": 0.5112,
+      "prob_over": 0.494,
+      "odd_1": 4.59,
+      "odd_x": 4.22,
+      "odd_2": 1.73,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.03,
+      "lam_away": 1.62,
+      "prob_over_05": 0.9293,
+      "prob_over_15": 0.7421,
+      "prob_over_25": 0.494,
+      "prob_over_35": 0.2749,
+      "prob_btts": 0.5157,
+      "prob_home_scores": 0.643,
+      "prob_away_scores": 0.8021,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1179
+        },
+        {
+          "score": "0-1",
+          "prob": 0.1145
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0955
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0927
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0728
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "RB Salzburg"
+    },
+    {
+      "home_team": "Wieczysta Kraków",
+      "away_team": "Korona Kielce",
+      "league": "POL-Ekstraklasa",
+      "time": "17h00",
+      "type": "grid",
+      "score": 4.9,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.4334,
+      "prob_x": 0.2582,
+      "prob_2": 0.3084,
+      "prob_over": 0.494,
+      "odd_1": 2.3,
+      "odd_x": 3.3,
+      "odd_2": 2.55,
+      "odd_over_25": 1.57,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.46,
+      "lam_away": 1.19,
       "prob_over_05": 0.9293,
       "prob_over_15": 0.7421,
       "prob_over_25": 0.494,
       "prob_over_35": 0.2749,
       "prob_btts": 0.5342,
-      "prob_home_scores": 0.6958,
-      "prob_away_scores": 0.7678,
+      "prob_home_scores": 0.7678,
+      "prob_away_scores": 0.6958,
       "prob_score_matrix": [
         {
           "score": "1-1",
           "prob": 0.1227
         },
         {
-          "score": "0-1",
+          "score": "1-0",
           "prob": 0.1032
         },
         {
-          "score": "1-2",
+          "score": "2-1",
           "prob": 0.0896
         },
         {
-          "score": "1-0",
+          "score": "0-1",
           "prob": 0.0841
         },
         {
-          "score": "0-2",
+          "score": "2-0",
           "prob": 0.0753
         }
       ],
       "live_watch": false,
-      "favori_team": "Málaga"
+      "favori_team": "Wieczysta Kraków"
     },
     {
-      "home_team": "Real Jaen",
-      "away_team": "Valencia",
-      "league": "Copa del Rey",
-      "time": "20h00",
-      "type": "grid",
-      "score": 4.9,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.2697,
-      "prob_x": 0.2533,
-      "prob_2": 0.477,
-      "prob_over": 0.494,
-      "odd_1": 3.84,
-      "odd_x": 3.93,
-      "odd_2": 1.75,
-      "odd_over_25": null,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.1,
-      "lam_away": 1.55,
-      "prob_over_05": 0.9293,
-      "prob_over_15": 0.7421,
-      "prob_over_25": 0.494,
-      "prob_over_35": 0.2749,
-      "prob_btts": 0.5255,
-      "prob_home_scores": 0.6671,
-      "prob_away_scores": 0.7878,
-      "prob_score_matrix": [
-        {
-          "score": "1-1",
-          "prob": 0.1205
-        },
-        {
-          "score": "0-1",
-          "prob": 0.1095
-        },
-        {
-          "score": "1-2",
-          "prob": 0.0934
-        },
-        {
-          "score": "0-2",
-          "prob": 0.0849
-        },
-        {
-          "score": "1-0",
-          "prob": 0.0777
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Valencia"
-    },
-    {
-      "home_team": "Cádiz CF",
-      "away_team": "Getafe",
-      "league": "Copa del Rey",
-      "time": "18h00",
+      "home_team": "Boulogne",
+      "away_team": "Pau FC",
+      "league": "FRA-Ligue 2",
+      "time": "19h00",
       "type": "grid",
       "score": 4.8,
       "selection": null,
@@ -436,102 +851,220 @@
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.193,
-      "prob_x": 0.2393,
-      "prob_2": 0.5677,
-      "prob_over": 0.4765,
-      "odd_1": 6.4,
-      "odd_x": 4.0,
-      "odd_2": 1.64,
-      "odd_over_25": null,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 0.88,
-      "lam_away": 1.7,
-      "prob_over_05": 0.9242,
-      "prob_over_15": 0.7287,
-      "prob_over_25": 0.4765,
-      "prob_over_35": 0.2597,
-      "prob_btts": 0.4783,
-      "prob_home_scores": 0.5852,
-      "prob_away_scores": 0.8173,
-      "prob_score_matrix": [
-        {
-          "score": "0-1",
-          "prob": 0.1288
-        },
-        {
-          "score": "1-1",
-          "prob": 0.1134
-        },
-        {
-          "score": "0-2",
-          "prob": 0.1095
-        },
-        {
-          "score": "1-2",
-          "prob": 0.0964
-        },
-        {
-          "score": "0-0",
-          "prob": 0.0758
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Getafe"
-    },
-    {
-      "home_team": "Real Ávila",
-      "away_team": "Getafe",
-      "league": "Copa del Rey",
-      "time": "18h00",
-      "type": "grid",
-      "score": 4.8,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.213,
-      "prob_x": 0.244,
-      "prob_2": 0.543,
+      "prob_1": 0.4691,
+      "prob_x": 0.257,
+      "prob_2": 0.2738,
       "prob_over": 0.4816,
-      "odd_1": 5.18,
-      "odd_x": 3.79,
-      "odd_2": 1.59,
-      "odd_over_25": 1.93,
+      "odd_1": 2.38,
+      "odd_x": 3.2,
+      "odd_2": 3.29,
+      "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 0.94,
-      "lam_away": 1.66,
+      "lam_home": 1.51,
+      "lam_away": 1.09,
       "prob_over_05": 0.9257,
       "prob_over_15": 0.7326,
       "prob_over_25": 0.4816,
       "prob_over_35": 0.264,
-      "prob_btts": 0.4935,
-      "prob_home_scores": 0.6094,
-      "prob_away_scores": 0.8099,
+      "prob_btts": 0.5171,
+      "prob_home_scores": 0.7791,
+      "prob_away_scores": 0.6638,
       "prob_score_matrix": [
         {
-          "score": "0-1",
-          "prob": 0.1233
+          "score": "1-1",
+          "prob": 0.1222
         },
+        {
+          "score": "1-0",
+          "prob": 0.1122
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0923
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0847
+        },
+        {
+          "score": "0-1",
+          "prob": 0.081
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Boulogne"
+    },
+    {
+      "home_team": "Clermont",
+      "away_team": "Metz",
+      "league": "FRA-Ligue 2",
+      "time": "19h00",
+      "type": "grid",
+      "score": 4.8,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.3468,
+      "prob_x": 0.2642,
+      "prob_2": 0.389,
+      "prob_over": 0.4791,
+      "odd_1": 3.22,
+      "odd_x": 3.42,
+      "odd_2": 2.31,
+      "odd_over_25": 1.88,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.25,
+      "lam_away": 1.34,
+      "prob_over_05": 0.925,
+      "prob_over_15": 0.7307,
+      "prob_over_25": 0.4791,
+      "prob_over_35": 0.2618,
+      "prob_btts": 0.5267,
+      "prob_home_scores": 0.7135,
+      "prob_away_scores": 0.7382,
+      "prob_score_matrix": [
         {
           "score": "1-1",
-          "prob": 0.1159
+          "prob": 0.1257
         },
         {
-          "score": "0-2",
-          "prob": 0.1023
+          "score": "0-1",
+          "prob": 0.1005
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0938
         },
         {
           "score": "1-2",
-          "prob": 0.0962
+          "prob": 0.0842
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0785
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Metz"
+    },
+    {
+      "home_team": "Montpellier",
+      "away_team": "Nantes",
+      "league": "FRA-Ligue 2",
+      "time": "19h00",
+      "type": "grid",
+      "score": 4.8,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.4178,
+      "prob_x": 0.2628,
+      "prob_2": 0.3194,
+      "prob_over": 0.4791,
+      "odd_1": 2.62,
+      "odd_x": 3.15,
+      "odd_2": 2.74,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.4,
+      "lam_away": 1.19,
+      "prob_over_05": 0.925,
+      "prob_over_15": 0.7307,
+      "prob_over_25": 0.4791,
+      "prob_over_35": 0.2618,
+      "prob_btts": 0.5242,
+      "prob_home_scores": 0.7534,
+      "prob_away_scores": 0.6958,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.125
+        },
+        {
+          "score": "1-0",
+          "prob": 0.105
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0893
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0875
+        },
+        {
+          "score": "0-0",
+          "prob": 0.075
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Montpellier"
+    },
+    {
+      "home_team": "Bologna",
+      "away_team": "AS Roma",
+      "league": "ITA-Serie A",
+      "time": "19h45",
+      "type": "grid",
+      "score": 4.8,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.2366,
+      "prob_x": 0.25,
+      "prob_2": 0.5134,
+      "prob_over": 0.4816,
+      "odd_1": 4.9,
+      "odd_x": 3.83,
+      "odd_2": 1.77,
+      "odd_over_25": 1.85,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.0,
+      "lam_away": 1.6,
+      "prob_over_05": 0.9257,
+      "prob_over_15": 0.7326,
+      "prob_over_25": 0.4816,
+      "prob_over_35": 0.264,
+      "prob_btts": 0.5045,
+      "prob_home_scores": 0.6321,
+      "prob_away_scores": 0.7981,
+      "prob_score_matrix": [
+        {
+          "score": "0-1",
+          "prob": 0.1188
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1188
+        },
+        {
+          "score": "0-2",
+          "prob": 0.0951
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0951
         },
         {
           "score": "0-0",
@@ -539,13 +1072,13 @@
         }
       ],
       "live_watch": false,
-      "favori_team": "Getafe"
+      "favori_team": "AS Roma"
     },
     {
-      "home_team": "Zaragoza",
-      "away_team": "Burgos CF",
-      "league": "Copa del Rey",
-      "time": "20h00",
+      "home_team": "Zagłębie Lubin",
+      "away_team": "Wisła Kraków",
+      "league": "POL-Ekstraklasa",
+      "time": "19h30",
       "type": "grid",
       "score": 4.8,
       "selection": null,
@@ -554,51 +1087,169 @@
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.4376,
-      "prob_x": 0.26,
-      "prob_2": 0.3024,
-      "prob_over": 0.4841,
-      "odd_1": 2.42,
-      "odd_x": 3.19,
-      "odd_2": 2.79,
+      "prob_1": 0.3285,
+      "prob_x": 0.2634,
+      "prob_2": 0.4082,
+      "prob_over": 0.4791,
+      "odd_1": 3.3,
+      "odd_x": 3.4,
+      "odd_2": 2.15,
+      "odd_over_25": 1.85,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.21,
+      "lam_away": 1.38,
+      "prob_over_05": 0.925,
+      "prob_over_15": 0.7307,
+      "prob_over_25": 0.4791,
+      "prob_over_35": 0.2618,
+      "prob_btts": 0.5252,
+      "prob_home_scores": 0.7018,
+      "prob_away_scores": 0.7484,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1253
+        },
+        {
+          "score": "0-1",
+          "prob": 0.1035
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0908
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0864
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0758
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Wisła Kraków"
+    },
+    {
+      "home_team": "Grenoble",
+      "away_team": "Guingamp",
+      "league": "FRA-Ligue 2",
+      "time": "19h00",
+      "type": "grid",
+      "score": 4.7,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.2982,
+      "prob_x": 0.2627,
+      "prob_2": 0.4391,
+      "prob_over": 0.4715,
+      "odd_1": 3.83,
+      "odd_x": 3.41,
+      "odd_2": 2.07,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 1.45,
-      "lam_away": 1.16,
-      "prob_over_05": 0.9265,
-      "prob_over_15": 0.7345,
-      "prob_over_25": 0.4841,
-      "prob_over_35": 0.2662,
-      "prob_btts": 0.5255,
-      "prob_home_scores": 0.7654,
-      "prob_away_scores": 0.6865,
+      "lam_home": 1.13,
+      "lam_away": 1.43,
+      "prob_over_05": 0.9227,
+      "prob_over_15": 0.7248,
+      "prob_over_25": 0.4715,
+      "prob_over_35": 0.2553,
+      "prob_btts": 0.515,
+      "prob_home_scores": 0.677,
+      "prob_away_scores": 0.7607,
       "prob_score_matrix": [
         {
           "score": "1-1",
-          "prob": 0.1237
-        },
-        {
-          "score": "1-0",
-          "prob": 0.1066
-        },
-        {
-          "score": "2-1",
-          "prob": 0.0897
+          "prob": 0.1249
         },
         {
           "score": "0-1",
-          "prob": 0.0853
+          "prob": 0.1105
         },
         {
-          "score": "2-0",
-          "prob": 0.0773
+          "score": "1-2",
+          "prob": 0.0893
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0874
+        },
+        {
+          "score": "0-2",
+          "prob": 0.079
         }
       ],
       "live_watch": false,
-      "favori_team": "Zaragoza"
+      "favori_team": "Guingamp"
+    },
+    {
+      "home_team": "FC Dynamo Makhachkala",
+      "away_team": "Kryliya Sovetov",
+      "league": "RUS-Premier League",
+      "time": "16h30",
+      "type": "grid",
+      "score": 4.7,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.3933,
+      "prob_x": 0.2652,
+      "prob_2": 0.3415,
+      "prob_over": 0.474,
+      "odd_1": 2.9,
+      "odd_x": 3.25,
+      "odd_2": 2.65,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.34,
+      "lam_away": 1.23,
+      "prob_over_05": 0.9235,
+      "prob_over_15": 0.7268,
+      "prob_over_25": 0.474,
+      "prob_over_35": 0.2575,
+      "prob_btts": 0.5224,
+      "prob_home_scores": 0.7382,
+      "prob_away_scores": 0.7077,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1261
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1026
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0941
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0845
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0776
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Kryliya Sovetov"
     }
   ]
 }
