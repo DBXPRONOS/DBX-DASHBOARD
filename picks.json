@@ -1,179 +1,360 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "17:38",
+  "date": "2026-12-09",
+  "updated_at": "19:56",
   "stats": {
-    "total_picks": 11,
-    "safes_vip": 2,
-    "value_bets": 0,
-    "score_moyen": 5.7,
+    "total_picks": 9,
+    "safes_vip": 0,
+    "value_bets": 4,
+    "score_moyen": 5.4,
     "real_stats_picks": 0,
-    "odds_only_picks": 11
+    "odds_only_picks": 9
   },
   "picks": [
     {
-      "home_team": "Bayern Munich",
-      "away_team": "Slavia Praha",
-      "league": "UEFA Champions League",
+      "home_team": "Granada CF",
+      "away_team": "Tenerife",
+      "league": "ESP-La Liga 2",
       "time": "20h00",
-      "type": "safe",
-      "score": 7.8,
-      "selection": "Bayern Munich gagne",
+      "type": "value",
+      "score": 5.1,
+      "selection": "Granada CF gagne",
       "market": "1X2 - 1",
-      "odd": 1.2,
-      "model_prob": 0.7753,
+      "odd": 2.2,
+      "model_prob": 0.511,
       "stake_pct": 0.02,
       "tags": [
-        "Safe VIP : 78%"
+        "Value +5.6pp edge"
       ],
-      "prob_1": 0.7753,
-      "prob_x": 0.1472,
-      "prob_2": 0.0774,
-      "prob_over": 0.6116,
-      "odd_1": 1.2,
-      "odd_x": 7.9,
-      "odd_2": 12.07,
+      "prob_1": 0.511,
+      "prob_x": 0.2499,
+      "prob_2": 0.2391,
+      "prob_over": 0.4841,
+      "odd_1": 2.2,
+      "odd_x": 3.21,
+      "odd_2": 3.77,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 2.5,
-      "lam_away": 0.66,
-      "prob_over_05": 0.9575,
-      "prob_over_15": 0.8234,
-      "prob_over_25": 0.6116,
-      "prob_over_35": 0.3885,
-      "prob_btts": 0.4435,
-      "prob_home_scores": 0.9179,
-      "prob_away_scores": 0.4832,
+      "lam_home": 1.6,
+      "lam_away": 1.01,
+      "prob_over_05": 0.9265,
+      "prob_over_15": 0.7345,
+      "prob_over_25": 0.4841,
+      "prob_over_35": 0.2662,
+      "prob_btts": 0.5074,
+      "prob_home_scores": 0.7981,
+      "prob_away_scores": 0.6358,
       "prob_score_matrix": [
         {
-          "score": "2-0",
-          "prob": 0.1326
-        },
-        {
-          "score": "3-0",
-          "prob": 0.1105
+          "score": "1-1",
+          "prob": 0.1188
         },
         {
           "score": "1-0",
-          "prob": 0.1061
+          "prob": 0.1177
         },
         {
           "score": "2-1",
-          "prob": 0.0875
+          "prob": 0.0951
         },
         {
-          "score": "3-1",
-          "prob": 0.0729
+          "score": "2-0",
+          "prob": 0.0941
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0743
         }
       ],
-      "live_watch": true,
-      "favori_team": "Bayern Munich"
+      "live_watch": false,
+      "favori_team": "Granada CF"
     },
     {
-      "home_team": "Villarreal",
-      "away_team": "Sabah FK",
-      "league": "UEFA Champions League",
-      "time": "17h45",
-      "type": "safe",
-      "score": 7.7,
-      "selection": "Villarreal gagne",
+      "home_team": "US Catanzaro 1929",
+      "away_team": "Virtus Entella",
+      "league": "ITA-Serie B",
+      "time": "19h01",
+      "type": "value",
+      "score": 5.1,
+      "selection": "US Catanzaro 1929 gagne",
       "market": "1X2 - 1",
-      "odd": 1.16,
-      "model_prob": 0.7716,
+      "odd": 2.2,
+      "model_prob": 0.5126,
       "stake_pct": 0.02,
       "tags": [
-        "Safe VIP : 77%"
+        "Value +5.8pp edge"
       ],
-      "prob_1": 0.7716,
-      "prob_x": 0.1488,
-      "prob_2": 0.0795,
-      "prob_over": 0.6116,
-      "odd_1": 1.16,
-      "odd_x": 7.52,
-      "odd_2": 11.13,
+      "prob_1": 0.5126,
+      "prob_x": 0.2613,
+      "prob_2": 0.2261,
+      "prob_over": 0.4303,
+      "odd_1": 2.2,
+      "odd_x": 2.2,
+      "odd_2": 4.4,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 2.49,
-      "lam_away": 0.67,
-      "prob_over_05": 0.9575,
-      "prob_over_15": 0.8234,
-      "prob_over_25": 0.6116,
-      "prob_over_35": 0.3885,
-      "prob_btts": 0.4478,
-      "prob_home_scores": 0.9171,
-      "prob_away_scores": 0.4883,
+      "lam_home": 1.5,
+      "lam_away": 0.9,
+      "prob_over_05": 0.9093,
+      "prob_over_15": 0.6916,
+      "prob_over_25": 0.4303,
+      "prob_over_35": 0.2213,
+      "prob_btts": 0.461,
+      "prob_home_scores": 0.7769,
+      "prob_away_scores": 0.5934,
       "prob_score_matrix": [
         {
+          "score": "1-0",
+          "prob": 0.1361
+        },
+        {
+          "score": "1-1",
+          "prob": 0.1225
+        },
+        {
           "score": "2-0",
+          "prob": 0.1021
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0919
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0907
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "US Catanzaro 1929"
+    },
+    {
+      "home_team": "Andorra CF",
+      "away_team": "Mallorca",
+      "league": "ESP-La Liga 2",
+      "time": "20h00",
+      "type": "value",
+      "score": 4.9,
+      "selection": "Andorra CF gagne",
+      "market": "1X2 - 1",
+      "odd": 2.28,
+      "model_prob": 0.489,
+      "stake_pct": 0.02,
+      "tags": [
+        "Value +5.0pp edge"
+      ],
+      "prob_1": 0.489,
+      "prob_x": 0.2531,
+      "prob_2": 0.2579,
+      "prob_over": 0.4866,
+      "odd_1": 2.28,
+      "odd_x": 3.3,
+      "odd_2": 3.47,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.56,
+      "lam_away": 1.06,
+      "prob_over_05": 0.9272,
+      "prob_over_15": 0.7365,
+      "prob_over_25": 0.4866,
+      "prob_over_35": 0.2684,
+      "prob_btts": 0.5162,
+      "prob_home_scores": 0.7899,
+      "prob_away_scores": 0.6535,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1204
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1136
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0939
+        },
+        {
+          "score": "2-0",
+          "prob": 0.0886
+        },
+        {
+          "score": "0-1",
+          "prob": 0.0772
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Andorra CF"
+    },
+    {
+      "home_team": "Arezzo",
+      "away_team": "Cesena FC",
+      "league": "ITA-Serie B",
+      "time": "19h01",
+      "type": "value",
+      "score": 4.2,
+      "selection": "Arezzo gagne",
+      "market": "1X2 - 1",
+      "odd": 3.2,
+      "model_prob": 0.3652,
+      "stake_pct": 0.02,
+      "tags": [
+        "Value +5.3pp edge"
+      ],
+      "prob_1": 0.3652,
+      "prob_x": 0.2794,
+      "prob_2": 0.3554,
+      "prob_over": 0.4198,
+      "odd_1": 3.2,
+      "odd_x": 2.3,
+      "odd_2": 2.65,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.19,
+      "lam_away": 1.17,
+      "prob_over_05": 0.9056,
+      "prob_over_15": 0.6827,
+      "prob_over_25": 0.4198,
+      "prob_over_35": 0.213,
+      "prob_btts": 0.4798,
+      "prob_home_scores": 0.6958,
+      "prob_away_scores": 0.6896,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
           "prob": 0.1315
         },
         {
-          "score": "3-0",
-          "prob": 0.1092
+          "score": "1-0",
+          "prob": 0.1124
         },
         {
-          "score": "1-0",
-          "prob": 0.1056
+          "score": "0-1",
+          "prob": 0.1105
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0944
         },
         {
           "score": "2-1",
-          "prob": 0.0881
-        },
-        {
-          "score": "3-1",
-          "prob": 0.0731
+          "prob": 0.0782
         }
       ],
-      "live_watch": true,
-      "favori_team": "Villarreal"
+      "live_watch": false,
+      "favori_team": "Cesena FC"
     },
     {
-      "home_team": "AS Roma",
-      "away_team": "Sporting Lisbon",
-      "league": "UEFA Champions League",
-      "time": "20h00",
+      "home_team": "Hellas Verona",
+      "away_team": "Avellino",
+      "league": "ITA-Serie B",
+      "time": "18h02",
       "type": "grid",
-      "score": 6.6,
+      "score": 8.5,
       "selection": null,
       "market": null,
       "odd": null,
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.6567,
-      "prob_x": 0.2003,
-      "prob_2": 0.143,
-      "prob_over": 0.554,
-      "odd_1": 1.49,
-      "odd_x": 4.54,
-      "odd_2": 5.51,
+      "prob_1": 0.8545,
+      "prob_x": 0.1045,
+      "prob_2": 0.0408,
+      "prob_over": 0.6542,
+      "odd_1": 1.02,
+      "odd_x": 19.0,
+      "odd_2": 500.0,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 2.06,
+      "lam_home": 2.87,
+      "lam_away": 0.5,
+      "prob_over_05": 0.9654,
+      "prob_over_15": 0.8495,
+      "prob_over_25": 0.6542,
+      "prob_over_35": 0.4349,
+      "prob_btts": 0.3711,
+      "prob_home_scores": 0.9433,
+      "prob_away_scores": 0.3936,
+      "prob_score_matrix": [
+        {
+          "score": "2-0",
+          "prob": 0.1416
+        },
+        {
+          "score": "3-0",
+          "prob": 0.1355
+        },
+        {
+          "score": "1-0",
+          "prob": 0.0987
+        },
+        {
+          "score": "4-0",
+          "prob": 0.0972
+        },
+        {
+          "score": "2-1",
+          "prob": 0.0708
+        }
+      ],
+      "live_watch": true,
+      "favori_team": "Hellas Verona"
+    },
+    {
+      "home_team": "CD Castellón",
+      "away_team": "SD Eibar",
+      "league": "ESP-La Liga 2",
+      "time": "20h00",
+      "type": "grid",
+      "score": 6.5,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.6486,
+      "prob_x": 0.2043,
+      "prob_2": 0.1471,
+      "prob_over": 0.5447,
+      "odd_1": 1.59,
+      "odd_x": 4.33,
+      "odd_2": 5.76,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 2.02,
       "lam_away": 0.84,
-      "prob_over_05": 0.945,
-      "prob_over_15": 0.7854,
-      "prob_over_25": 0.554,
-      "prob_over_35": 0.3304,
-      "prob_btts": 0.4959,
-      "prob_home_scores": 0.8725,
+      "prob_over_05": 0.9427,
+      "prob_over_15": 0.7789,
+      "prob_over_25": 0.5447,
+      "prob_over_35": 0.3214,
+      "prob_btts": 0.4929,
+      "prob_home_scores": 0.8673,
       "prob_away_scores": 0.5683,
       "prob_score_matrix": [
         {
           "score": "2-0",
-          "prob": 0.1167
+          "prob": 0.1168
         },
         {
           "score": "1-0",
-          "prob": 0.1133
+          "prob": 0.1157
         },
         {
           "score": "2-1",
@@ -181,21 +362,21 @@
         },
         {
           "score": "1-1",
-          "prob": 0.0952
+          "prob": 0.0972
         },
         {
           "score": "3-0",
-          "prob": 0.0802
+          "prob": 0.0787
         }
       ],
       "live_watch": false,
-      "favori_team": "AS Roma"
+      "favori_team": "CD Castellón"
     },
     {
-      "home_team": "Napoli",
-      "away_team": "Club Brugge",
-      "league": "UEFA Champions League",
-      "time": "20h00",
+      "home_team": "Rayo Vallecano",
+      "away_team": "Athletic Bilbao",
+      "league": "ESP-La Liga",
+      "time": "18h59",
       "type": "grid",
       "score": 5.4,
       "selection": null,
@@ -204,464 +385,169 @@
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.5449,
-      "prob_x": 0.2338,
-      "prob_2": 0.2214,
-      "prob_over": 0.5329,
-      "odd_1": 1.8,
-      "odd_x": 4.1,
-      "odd_2": 3.4,
+      "prob_1": 0.0794,
+      "prob_x": 0.1641,
+      "prob_2": 0.7565,
+      "prob_over": 0.54,
+      "odd_1": 29.0,
+      "odd_x": 10.0,
+      "odd_2": 1.01,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 1.77,
-      "lam_away": 1.04,
-      "prob_over_05": 0.9398,
-      "prob_over_15": 0.7706,
-      "prob_over_25": 0.5329,
-      "prob_over_35": 0.3103,
-      "prob_btts": 0.5364,
-      "prob_home_scores": 0.8297,
-      "prob_away_scores": 0.6465,
+      "lam_home": 0.58,
+      "lam_away": 2.26,
+      "prob_over_05": 0.9415,
+      "prob_over_15": 0.7756,
+      "prob_over_25": 0.54,
+      "prob_over_35": 0.3169,
+      "prob_btts": 0.3942,
+      "prob_home_scores": 0.4401,
+      "prob_away_scores": 0.8956,
       "prob_score_matrix": [
         {
-          "score": "1-1",
-          "prob": 0.1108
-        },
-        {
-          "score": "1-0",
-          "prob": 0.1066
-        },
-        {
-          "score": "2-1",
-          "prob": 0.0981
-        },
-        {
-          "score": "2-0",
-          "prob": 0.0943
+          "score": "0-2",
+          "prob": 0.1492
         },
         {
           "score": "0-1",
-          "prob": 0.0626
+          "prob": 0.132
+        },
+        {
+          "score": "0-3",
+          "prob": 0.1124
+        },
+        {
+          "score": "1-2",
+          "prob": 0.0865
+        },
+        {
+          "score": "1-1",
+          "prob": 0.0766
         }
       ],
-      "live_watch": false,
-      "favori_team": "Napoli"
+      "live_watch": true,
+      "favori_team": "Athletic Bilbao"
     },
     {
-      "home_team": "Barcelona",
-      "away_team": "Manchester City",
-      "league": "UEFA Champions League",
-      "time": "20h00",
+      "home_team": "Palermo",
+      "away_team": "Cremonese",
+      "league": "ITA-Serie B",
+      "time": "19h01",
       "type": "grid",
-      "score": 5.3,
+      "score": 5.1,
       "selection": null,
       "market": null,
       "odd": null,
       "model_prob": null,
       "stake_pct": 0.02,
       "tags": [],
-      "prob_1": 0.5164,
-      "prob_x": 0.2402,
-      "prob_2": 0.2434,
-      "prob_over": 0.5282,
-      "odd_1": 1.96,
-      "odd_x": 4.17,
-      "odd_2": 3.21,
-      "odd_over_25": null,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.7,
-      "lam_away": 1.09,
-      "prob_over_05": 0.9386,
-      "prob_over_15": 0.7672,
-      "prob_over_25": 0.5282,
-      "prob_over_35": 0.3058,
-      "prob_btts": 0.5425,
-      "prob_home_scores": 0.8173,
-      "prob_away_scores": 0.6638,
-      "prob_score_matrix": [
-        {
-          "score": "1-1",
-          "prob": 0.1138
-        },
-        {
-          "score": "1-0",
-          "prob": 0.1044
-        },
-        {
-          "score": "2-1",
-          "prob": 0.0967
-        },
-        {
-          "score": "2-0",
-          "prob": 0.0888
-        },
-        {
-          "score": "0-1",
-          "prob": 0.0669
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Barcelona"
-    },
-    {
-      "home_team": "Manchester United",
-      "away_team": "RB Leipzig",
-      "league": "UEFA Champions League",
-      "time": "20h00",
-      "type": "grid",
-      "score": 5.3,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.5093,
-      "prob_x": 0.2409,
-      "prob_2": 0.2498,
-      "prob_over": 0.5305,
-      "odd_1": 1.94,
-      "odd_x": 4.2,
-      "odd_2": 3.0,
-      "odd_over_25": null,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.69,
-      "lam_away": 1.11,
-      "prob_over_05": 0.9392,
-      "prob_over_15": 0.7689,
-      "prob_over_25": 0.5305,
-      "prob_over_35": 0.3081,
-      "prob_btts": 0.5467,
-      "prob_home_scores": 0.8155,
-      "prob_away_scores": 0.6704,
-      "prob_score_matrix": [
-        {
-          "score": "1-1",
-          "prob": 0.1141
-        },
-        {
-          "score": "1-0",
-          "prob": 0.1028
-        },
-        {
-          "score": "2-1",
-          "prob": 0.0964
-        },
-        {
-          "score": "2-0",
-          "prob": 0.0868
-        },
-        {
-          "score": "0-1",
-          "prob": 0.0675
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Manchester United"
-    },
-    {
-      "home_team": "Viking FK",
-      "away_team": "Feyenoord",
-      "league": "UEFA Champions League",
-      "time": "17h45",
-      "type": "grid",
-      "score": 5.2,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.4732,
-      "prob_x": 0.2487,
-      "prob_2": 0.2781,
-      "prob_over": 0.5185,
+      "prob_1": 0.5057,
+      "prob_x": 0.2551,
+      "prob_2": 0.2392,
+      "prob_over": 0.4639,
       "odd_1": 2.1,
-      "odd_x": 3.9,
-      "odd_2": 2.8,
+      "odd_x": 2.6,
+      "odd_2": 3.65,
       "odd_over_25": null,
       "priority": false,
       "data_source": "odds_only",
       "score_breakdown": null,
       "score_breakdown_notes": null,
-      "lam_home": 1.59,
-      "lam_away": 1.16,
-      "prob_over_05": 0.9361,
-      "prob_over_15": 0.7603,
-      "prob_over_25": 0.5185,
-      "prob_over_35": 0.297,
-      "prob_btts": 0.5465,
-      "prob_home_scores": 0.7961,
-      "prob_away_scores": 0.6865,
+      "lam_home": 1.55,
+      "lam_away": 0.98,
+      "prob_over_05": 0.9203,
+      "prob_over_15": 0.7188,
+      "prob_over_25": 0.4639,
+      "prob_over_35": 0.2489,
+      "prob_btts": 0.4921,
+      "prob_home_scores": 0.7878,
+      "prob_away_scores": 0.6247,
       "prob_score_matrix": [
         {
-          "score": "1-1",
-          "prob": 0.1179
-        },
-        {
           "score": "1-0",
-          "prob": 0.1016
+          "prob": 0.1235
         },
         {
-          "score": "2-1",
-          "prob": 0.0937
+          "score": "1-1",
+          "prob": 0.121
         },
         {
           "score": "2-0",
-          "prob": 0.0808
-        },
-        {
-          "score": "0-1",
-          "prob": 0.0742
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Viking FK"
-    },
-    {
-      "home_team": "Aston Villa",
-      "away_team": "Paris Saint Germain",
-      "league": "UEFA Champions League",
-      "time": "20h00",
-      "type": "grid",
-      "score": 5.0,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.3065,
-      "prob_x": 0.2574,
-      "prob_2": 0.436,
-      "prob_over": 0.4965,
-      "odd_1": 3.45,
-      "odd_x": 4.0,
-      "odd_2": 1.95,
-      "odd_over_25": 1.45,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.19,
-      "lam_away": 1.47,
-      "prob_over_05": 0.9301,
-      "prob_over_15": 0.744,
-      "prob_over_25": 0.4965,
-      "prob_over_35": 0.2771,
-      "prob_btts": 0.5358,
-      "prob_home_scores": 0.6958,
-      "prob_away_scores": 0.7701,
-      "prob_score_matrix": [
-        {
-          "score": "1-1",
-          "prob": 0.1224
-        },
-        {
-          "score": "0-1",
-          "prob": 0.1028
-        },
-        {
-          "score": "1-2",
-          "prob": 0.0899
-        },
-        {
-          "score": "1-0",
-          "prob": 0.0832
-        },
-        {
-          "score": "0-2",
-          "prob": 0.0756
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Paris Saint Germain"
-    },
-    {
-      "home_team": "AEK Athens",
-      "away_team": "Galatasaray",
-      "league": "UEFA Champions League",
-      "time": "20h00",
-      "type": "grid",
-      "score": 4.9,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.4334,
-      "prob_x": 0.2582,
-      "prob_2": 0.3084,
-      "prob_over": 0.494,
-      "odd_1": 2.46,
-      "odd_x": 3.5,
-      "odd_2": 2.75,
-      "odd_over_25": 1.64,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.46,
-      "lam_away": 1.19,
-      "prob_over_05": 0.9293,
-      "prob_over_15": 0.7421,
-      "prob_over_25": 0.494,
-      "prob_over_35": 0.2749,
-      "prob_btts": 0.5342,
-      "prob_home_scores": 0.7678,
-      "prob_away_scores": 0.6958,
-      "prob_score_matrix": [
-        {
-          "score": "1-1",
-          "prob": 0.1227
-        },
-        {
-          "score": "1-0",
-          "prob": 0.1032
+          "prob": 0.0957
         },
         {
           "score": "2-1",
-          "prob": 0.0896
+          "prob": 0.0938
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0797
+        }
+      ],
+      "live_watch": false,
+      "favori_team": "Palermo"
+    },
+    {
+      "home_team": "Empoli",
+      "away_team": "Südtirol",
+      "league": "ITA-Serie B",
+      "time": "19h01",
+      "type": "grid",
+      "score": 4.2,
+      "selection": null,
+      "market": null,
+      "odd": null,
+      "model_prob": null,
+      "stake_pct": 0.02,
+      "tags": [],
+      "prob_1": 0.415,
+      "prob_x": 0.2772,
+      "prob_2": 0.3077,
+      "prob_over": 0.4198,
+      "odd_1": 2.63,
+      "odd_x": 2.06,
+      "odd_2": 2.9,
+      "odd_over_25": null,
+      "priority": false,
+      "data_source": "odds_only",
+      "score_breakdown": null,
+      "score_breakdown_notes": null,
+      "lam_home": 1.29,
+      "lam_away": 1.07,
+      "prob_over_05": 0.9056,
+      "prob_over_15": 0.6827,
+      "prob_over_25": 0.4198,
+      "prob_over_35": 0.213,
+      "prob_btts": 0.4761,
+      "prob_home_scores": 0.7247,
+      "prob_away_scores": 0.657,
+      "prob_score_matrix": [
+        {
+          "score": "1-1",
+          "prob": 0.1303
+        },
+        {
+          "score": "1-0",
+          "prob": 0.1218
         },
         {
           "score": "0-1",
+          "prob": 0.101
+        },
+        {
+          "score": "0-0",
+          "prob": 0.0944
+        },
+        {
+          "score": "2-1",
           "prob": 0.0841
-        },
-        {
-          "score": "2-0",
-          "prob": 0.0753
         }
       ],
       "live_watch": false,
-      "favori_team": "AEK Athens"
-    },
-    {
-      "home_team": "Sampdoria",
-      "away_team": "Modena",
-      "league": "ITA-Serie B",
-      "time": "18h30",
-      "type": "grid",
-      "score": 4.6,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.3073,
-      "prob_x": 0.2669,
-      "prob_2": 0.4259,
-      "prob_over": 0.4587,
-      "odd_1": 3.65,
-      "odd_x": 3.0,
-      "odd_2": 2.08,
-      "odd_over_25": 2.12,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 1.13,
-      "lam_away": 1.38,
-      "prob_over_05": 0.9187,
-      "prob_over_15": 0.7147,
-      "prob_over_25": 0.4587,
-      "prob_over_35": 0.2446,
-      "prob_btts": 0.5067,
-      "prob_home_scores": 0.677,
-      "prob_away_scores": 0.7484,
-      "prob_score_matrix": [
-        {
-          "score": "1-1",
-          "prob": 0.1267
-        },
-        {
-          "score": "0-1",
-          "prob": 0.1122
-        },
-        {
-          "score": "1-0",
-          "prob": 0.0918
-        },
-        {
-          "score": "1-2",
-          "prob": 0.0874
-        },
-        {
-          "score": "0-0",
-          "prob": 0.0813
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Modena"
-    },
-    {
-      "home_team": "Ascoli",
-      "away_team": "Juve Stabia",
-      "league": "ITA-Serie B",
-      "time": "16h16",
-      "type": "grid",
-      "score": 4.5,
-      "selection": null,
-      "market": null,
-      "odd": null,
-      "model_prob": null,
-      "stake_pct": 0.02,
-      "tags": [],
-      "prob_1": 0.1789,
-      "prob_x": 0.2426,
-      "prob_2": 0.5785,
-      "prob_over": 0.4459,
-      "odd_1": 7.5,
-      "odd_x": 3.05,
-      "odd_2": 1.56,
-      "odd_over_25": null,
-      "priority": false,
-      "data_source": "odds_only",
-      "score_breakdown": null,
-      "score_breakdown_notes": null,
-      "lam_home": 0.8,
-      "lam_away": 1.66,
-      "prob_over_05": 0.9146,
-      "prob_over_15": 0.7044,
-      "prob_over_25": 0.4459,
-      "prob_over_35": 0.2339,
-      "prob_btts": 0.446,
-      "prob_home_scores": 0.5507,
-      "prob_away_scores": 0.8099,
-      "prob_score_matrix": [
-        {
-          "score": "0-1",
-          "prob": 0.1418
-        },
-        {
-          "score": "0-2",
-          "prob": 0.1177
-        },
-        {
-          "score": "1-1",
-          "prob": 0.1135
-        },
-        {
-          "score": "1-2",
-          "prob": 0.0942
-        },
-        {
-          "score": "0-0",
-          "prob": 0.0854
-        }
-      ],
-      "live_watch": false,
-      "favori_team": "Juve Stabia"
+      "favori_team": "Empoli"
     }
   ]
 }
